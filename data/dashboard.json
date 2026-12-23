@@ -1,5 +1,5 @@
 {
- "generated_at": "23.12.2026 16:52 МСК",
+ "generated_at": "23.12.2026 23:44 МСК",
  "months": [
   "2025-01",
   "2025-02",
@@ -1766,6 +1766,7 @@
   "core_mom": "RuntimeError: парсер вернул пустой результат",
   "ie_pop": "RuntimeError: GET https://cbr.ru/analytics/dkp/inflationary_expectations/: 403 Client Error: Forbidden for url: https://cbr.ru/analytics/dkp/inflationary_expectations/",
   "obs_inf": "RuntimeError: GET https://cbr.ru/analytics/dkp/inflationary_expectations/: 403 Client Error: Forbidden for url: https://cbr.ru/analytics/dkp/inflationary_expectations/",
+  "ie_biz": "RuntimeError: GET https://cbr.ru/analytics/dkp/inflationary_expectations/: 403 Client Error: Forbidden for url: https://cbr.ru/analytics/dkp/inflationary_expectations/",
   "food_mom": "RuntimeError: GET https://rosstat.gov.ru/statistics/price: HTTPSConnectionPool(host='rosstat.gov.ru', port=443): Max retries exceeded with url: /statistics/price (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
   "food_yoy": "KeyError: 'food_yoy'",
   "nonfood_mom": "RuntimeError: GET https://rosstat.gov.ru/statistics/price: HTTPSConnectionPool(host='rosstat.gov.ru', port=443): Max retries exceeded with url: /statistics/price (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
